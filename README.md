@@ -3,6 +3,7 @@
 **Software Engineer** focused on **Full-Stack Web Development**, **Backend Architecture**, **ERP & FinTech Systems**, and **Android Development**.  
 I build practical, production-oriented software tailored for Arabic RTL workflows and regional business standards (Egypt ETA & Saudi ZATCA e-invoicing, financial modeling, and offline-first POS).
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ahmedmostafa.github.io-10B981?style=flat&logo=githubpages&logoColor=white)](https://ahmedmostafa27102002-arch.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mostafa-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mostafa-007384241)
 [![Email](https://img.shields.io/badge/Email-ahmedmostafa27102002%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ahmedmostafa27102002@gmail.com)
 
@@ -29,5 +30,6 @@ I build practical, production-oriented software tailored for Arabic RTL workflow
 
 ## Let's Connect
 
+- **Portfolio:** [ahmedmostafa27102002-arch.github.io](https://ahmedmostafa27102002-arch.github.io)
 - **LinkedIn:** [linkedin.com/in/ahmed-mostafa-007384241](https://www.linkedin.com/in/ahmed-mostafa-007384241)
 - **Email:** [ahmedmostafa27102002@gmail.com](mailto:ahmedmostafa27102002@gmail.com)
